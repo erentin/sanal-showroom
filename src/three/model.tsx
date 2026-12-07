@@ -1,39 +1,47 @@
 import { useEffect, useMemo } from 'react';
-import { useGLTF, Environment, Lightformer } from '@react-three/drei';
-import { Box3, Color, type Material, type Mesh, type MeshPhysicalMaterial, Vector3 } from 'three';
+import { useGLTF } from '@react-three/drei';
+import { Box3, type Color, type Material, type Mesh, type MeshPhysicalMaterial, type Texture, Vector3 } from 'three';
 import { assetUrl } from '../data/api';
-import type { Variant } from '../types';
+import { chosenOptions } from '../store';
+import type { Config, Product } from '../types';
+import { requestShadowUpdate } from './Lighting';
 
 interface Original {
   color: Color;
   sheenColor: Color | null;
   roughness: number;
   metalness: number;
+  map: Texture | null;
+  roughnessMap: Texture | null;
+  metalnessMap: Texture | null;
 }
 
 /**
- * GLB dosyasını yükler (Meshopt çözücü ile), örneğe özel bir kopya üretir,
- * tabanını y=0'a ve merkezini x/z=0'a hizalar ve seçili varyantı uygular.
- * Aynı adres için dosya yalnızca bir kez indirilir; her yerleşim kendi kopyasını alır.
+ * GLB dosyasını yükler (Meshopt çözücüyle), yerleşime özel bir kopya üretir,
+ * tabanını y=0'a ve merkezini x/z=0'a hizalar ve malzeme bölgesi seçimlerini uygular.
+ * Aynı adres bir kez indirilir; her yerleşim geometriyi paylaşır, malzemeleri kendine aittir.
  */
-export function useProductObject(url: string, variant: Variant | null) {
+export function useModel(url: string, product?: Product | null, config?: Config) {
   // useDraco=false: Draco çözücüsü dış CDN gerektirir; modeller Meshopt ile sıkıştırıldı.
   const { scene } = useGLTF(assetUrl(url), false, true);
 
   const prepared = useMemo(() => {
     const object = scene.clone(true);
     const materials: MeshPhysicalMaterial[] = [];
+    const seen = new Map<Material, Material>();
     object.traverse((o) => {
       const mesh = o as Mesh;
       if (!mesh.isMesh) return;
       mesh.castShadow = true;
       mesh.receiveShadow = true;
       const cloneOne = (m: Material) => {
+        if (seen.has(m)) return seen.get(m)!;
         const c = m.clone() as MeshPhysicalMaterial;
         if (c.color) {
-          c.userData.original = { color: c.color.clone(), sheenColor: c.sheenColor?.clone() ?? null, roughness: c.roughness, metalness: c.metalness } satisfies Original;
+          c.userData.original = { color: c.color.clone(), sheenColor: c.sheenColor?.clone() ?? null, roughness: c.roughness, metalness: c.metalness, map: c.map, roughnessMap: c.roughnessMap, metalnessMap: c.metalnessMap } satisfies Original;
           materials.push(c);
         }
+        seen.set(m, c);
         return c;
       };
       mesh.material = Array.isArray(mesh.material) ? mesh.material.map(cloneOne) : cloneOne(mesh.material);
@@ -44,51 +52,57 @@ export function useProductObject(url: string, variant: Variant | null) {
     return { object, materials, size, offset: new Vector3(-center.x, -box.min.y, -center.z) };
   }, [scene]);
 
+  const key = product ? JSON.stringify(config ?? {}) : '';
   useEffect(() => {
+    if (!product) return;
+    const chosen = chosenOptions(product, config);
     for (const m of prepared.materials) {
-      const o = m.userData.original as Original;
-      m.color.copy(o.color);
-      if (o.sheenColor) m.sheenColor.copy(o.sheenColor);
-      m.roughness = o.roughness;
-      m.metalness = o.metalness;
-      if (variant && m.name === variant.target_material) {
-        m.color.set(variant.color);
-        if (variant.sheen_color && o.sheenColor) m.sheenColor.set(variant.sheen_color);
-        if (variant.roughness != null) m.roughness = variant.roughness;
-        if (variant.metalness != null) m.metalness = variant.metalness;
+      const orig = m.userData.original as Original;
+      const hadMap = !!m.map;
+      m.color.copy(orig.color);
+      if (orig.sheenColor) m.sheenColor.copy(orig.sheenColor);
+      m.roughness = orig.roughness;
+      m.metalness = orig.metalness;
+      m.map = orig.map;
+      m.roughnessMap = orig.roughnessMap;
+      m.metalnessMap = orig.metalnessMap;
+      const hit = chosen.find((c) => c.zone.materials.includes(m.name));
+      const opt = hit?.option;
+      if (opt && opt.mode !== 'original') {
+        if (opt.color) m.color.set(opt.color);
+        if (opt.sheen_color && orig.sheenColor) m.sheenColor.set(opt.sheen_color);
+        if (opt.mode === 'solid') {
+          // Yeniden döşeme: renk dokusu kaldırılır; yüzey kabartısı (normal) korunur
+          m.map = null;
+          if (opt.metalness != null) {
+            m.metalnessMap = null;
+            m.roughnessMap = null;
+          }
+        }
+        if (opt.roughness != null) m.roughness = opt.roughness;
+        if (opt.metalness != null) m.metalness = opt.metalness;
       }
+      if (hadMap !== !!m.map) m.needsUpdate = true;
     }
-  }, [prepared, variant]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [prepared, product, key]);
 
-  useEffect(
-    () => () => {
+  useEffect(() => {
+    requestShadowUpdate();
+    return () => {
       for (const m of prepared.materials) m.dispose();
-    },
-    [prepared],
-  );
+      requestShadowUpdate();
+    };
+  }, [prepared]);
 
   return prepared;
 }
 
-export function ModelView({ url, variant }: { url: string; variant: Variant | null }) {
-  const { object, offset } = useProductObject(url, variant);
+export function Model({ url, product, config }: { url: string; product?: Product | null; config?: Config }) {
+  const { object, offset } = useModel(url, product, config);
   return (
     <group position={offset}>
       <primitive object={object} />
     </group>
-  );
-}
-
-/** Dış dosya indirmeden, kodla üretilen yansıma ortamı */
-export function StudioEnvironment({ intensity = 0.55 }: { intensity?: number }) {
-  return (
-    <Environment resolution={128} frames={1} environmentIntensity={intensity}>
-      <color attach="background" args={['#b9b2a6']} />
-      <Lightformer form="rect" intensity={3} position={[0, 4, 0]} rotation-x={Math.PI / 2} scale={[8, 6, 1]} />
-      <Lightformer form="rect" intensity={2.5} position={[1.5, 1.6, -5]} scale={[4, 2, 1]} />
-      <Lightformer form="rect" intensity={1} position={[5, 1.5, 0]} rotation-y={-Math.PI / 2} scale={[6, 3, 1]} />
-      <Lightformer form="rect" intensity={1} position={[-5, 1.5, 0]} rotation-y={Math.PI / 2} scale={[6, 3, 1]} />
-      <Lightformer form="rect" intensity={0.6} position={[0, 1.5, 5]} rotation-y={Math.PI} scale={[6, 3, 1]} />
-    </Environment>
   );
 }
