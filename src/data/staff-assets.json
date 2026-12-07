@@ -1,0 +1,50 @@
+[
+ {
+  "id": "deniz",
+  "source": "Microsoft Rocketbox · Business_Female_01",
+  "source_url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Business_Female_01",
+  "author": "Microsoft",
+  "license": "MIT",
+  "license_url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "kb": 2488,
+  "bounds": [
+   121.73,
+   174.04,
+   30.5
+  ],
+  "target_height_m": 1.68,
+  "joints": 80
+ },
+ {
+  "id": "selin",
+  "source": "Microsoft Rocketbox · Business_Female_02",
+  "source_url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Business_Female_02",
+  "author": "Microsoft",
+  "license": "MIT",
+  "license_url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "kb": 2281,
+  "bounds": [
+   121.73,
+   172.88,
+   30.54
+  ],
+  "target_height_m": 1.66,
+  "joints": 80
+ },
+ {
+  "id": "mert",
+  "source": "Microsoft Rocketbox · Business_Male_01",
+  "source_url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Business_Male_01",
+  "author": "Microsoft",
+  "license": "MIT",
+  "license_url": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+  "kb": 1758,
+  "bounds": [
+   134.78,
+   180.65,
+   35.12
+  ],
+  "target_height_m": 1.8,
+  "joints": 80
+ }
+]

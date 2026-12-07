@@ -1,0 +1,3936 @@
+{
+ "generated_by": "scripts/build-assets.mjs",
+ "models": [
+  {
+   "id": "sofa-02",
+   "title": "Sofa 02",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/sofa_02",
+   "author": "Kirill Sannikov",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 1238,
+   "light": {
+    "file": "models/sofa-02.glb",
+    "kb": 108,
+    "triangles": 2728,
+    "size_m": [
+     1.807,
+     0.71,
+     0.818
+    ]
+   },
+   "detail": {
+    "file": "models/sofa-02.detail.glb",
+    "kb": 258,
+    "triangles": 2728,
+    "size_m": [
+     1.807,
+     0.71,
+     0.818
+    ]
+   },
+   "materials": [
+    {
+     "name": "sofa_02",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "sofa-03",
+   "title": "Sofa 03",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/sofa_03",
+   "author": "Fran Calvente",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 1690,
+   "light": {
+    "file": "models/sofa-03.glb",
+    "kb": 227,
+    "triangles": 8004,
+    "size_m": [
+     2.731,
+     1.118,
+     0.925
+    ]
+   },
+   "detail": {
+    "file": "models/sofa-03.detail.glb",
+    "kb": 561,
+    "triangles": 8004,
+    "size_m": [
+     2.731,
+     1.118,
+     0.925
+    ]
+   },
+   "materials": [
+    {
+     "name": "sofa_03",
+     "textured": true
+    },
+    {
+     "name": "sofa_03_fringe",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "sofa-01",
+   "title": "Sofa 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/Sofa_01",
+   "author": "Kirill Sannikov",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 2167,
+   "light": {
+    "file": "models/sofa-01.glb",
+    "kb": 148,
+    "triangles": 4101,
+    "size_m": [
+     1.571,
+     0.797,
+     0.658
+    ]
+   },
+   "detail": {
+    "file": "models/sofa-01.detail.glb",
+    "kb": 736,
+    "triangles": 4101,
+    "size_m": [
+     1.571,
+     0.797,
+     0.658
+    ]
+   },
+   "materials": [
+    {
+     "name": "Sofa_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "arm-chair-01",
+   "title": "Arm Chair 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/ArmChair_01",
+   "author": "Kirill Sannikov",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 2740,
+   "light": {
+    "file": "models/arm-chair-01.glb",
+    "kb": 234,
+    "triangles": 5626,
+    "size_m": [
+     0.848,
+     1.065,
+     0.766
+    ]
+   },
+   "detail": {
+    "file": "models/arm-chair-01.detail.glb",
+    "kb": 792,
+    "triangles": 5626,
+    "size_m": [
+     0.848,
+     1.065,
+     0.766
+    ]
+   },
+   "materials": [
+    {
+     "name": "Armchair_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "green-chair-01",
+   "title": "Green Chair 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/GreenChair_01",
+   "author": "Kirill Sannikov",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 1938,
+   "light": {
+    "file": "models/green-chair-01.glb",
+    "kb": 169,
+    "triangles": 4213,
+    "size_m": [
+     0.673,
+     1.059,
+     0.664
+    ]
+   },
+   "detail": {
+    "file": "models/green-chair-01.detail.glb",
+    "kb": 470,
+    "triangles": 4213,
+    "size_m": [
+     0.673,
+     1.059,
+     0.664
+    ]
+   },
+   "materials": [
+    {
+     "name": "GreenChair_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "ottoman-01",
+   "title": "Ottoman 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/Ottoman_01",
+   "author": "Caspian Fortune",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 2459,
+   "light": {
+    "file": "models/ottoman-01.glb",
+    "kb": 164,
+    "triangles": 4240,
+    "size_m": [
+     0.885,
+     0.624,
+     0.621
+    ]
+   },
+   "detail": {
+    "file": "models/ottoman-01.detail.glb",
+    "kb": 587,
+    "triangles": 4240,
+    "size_m": [
+     0.885,
+     0.624,
+     0.621
+    ]
+   },
+   "materials": [
+    {
+     "name": "Ottoman_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "mid-century-lounge-chair",
+   "title": "Mid Century Lounge Chair",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/mid_century_lounge_chair",
+   "author": "Kuutti Siitonen",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 7560,
+   "light": {
+    "file": "models/mid-century-lounge-chair.glb",
+    "kb": 203,
+    "triangles": 6148,
+    "size_m": [
+     1.009,
+     1.169,
+     1.19
+    ]
+   },
+   "detail": {
+    "file": "models/mid-century-lounge-chair.detail.glb",
+    "kb": 558,
+    "triangles": 6148,
+    "size_m": [
+     1.009,
+     1.169,
+     1.19
+    ]
+   },
+   "materials": [
+    {
+     "name": "mid_century_lounge_chair",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "modern-arm-chair-01",
+   "title": "Modern Arm Chair 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/modern_arm_chair_01",
+   "author": "Vibrant Nordic",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 9006,
+   "light": {
+    "file": "models/modern-arm-chair-01.glb",
+    "kb": 225,
+    "triangles": 8916,
+    "size_m": [
+     0.82,
+     1.023,
+     0.987
+    ]
+   },
+   "detail": {
+    "file": "models/modern-arm-chair-01.detail.glb",
+    "kb": 543,
+    "triangles": 8916,
+    "size_m": [
+     0.82,
+     1.023,
+     0.987
+    ]
+   },
+   "materials": [
+    {
+     "name": "modern_arm_chair_01_legs",
+     "textured": true
+    },
+    {
+     "name": "modern_arm_chair_01_pillow",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "dining-chair-02",
+   "title": "Dining Chair 02",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/dining_chair_02",
+   "author": "James Ray Cock",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 1874,
+   "light": {
+    "file": "models/dining-chair-02.glb",
+    "kb": 262,
+    "triangles": 22013,
+    "size_m": [
+     0.434,
+     0.973,
+     0.576
+    ]
+   },
+   "detail": {
+    "file": "models/dining-chair-02.detail.glb",
+    "kb": 416,
+    "triangles": 22013,
+    "size_m": [
+     0.434,
+     0.973,
+     0.576
+    ]
+   },
+   "materials": [
+    {
+     "name": "dining_chair_02",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "bar-chair-round-01",
+   "title": "Bar Chair Round 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/bar_chair_round_01",
+   "author": "Dairon Sanchez",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 6984,
+   "light": {
+    "file": "models/bar-chair-round-01.glb",
+    "kb": 546,
+    "triangles": 14373,
+    "size_m": [
+     0.483,
+     0.751,
+     0.486
+    ]
+   },
+   "detail": {
+    "file": "models/bar-chair-round-01.detail.glb",
+    "kb": 872,
+    "triangles": 14373,
+    "size_m": [
+     0.483,
+     0.751,
+     0.486
+    ]
+   },
+   "materials": [
+    {
+     "name": "Bar Chair",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "chinese-armchair",
+   "title": "Chinese Armchair",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/chinese_armchair",
+   "author": "Kirill Sannikov",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 5766,
+   "light": {
+    "file": "models/chinese-armchair.glb",
+    "kb": 143,
+    "triangles": 2675,
+    "size_m": [
+     0.848,
+     1.587,
+     0.789
+    ]
+   },
+   "detail": {
+    "file": "models/chinese-armchair.detail.glb",
+    "kb": 349,
+    "triangles": 2675,
+    "size_m": [
+     0.848,
+     1.587,
+     0.789
+    ]
+   },
+   "materials": [
+    {
+     "name": "chinese_armchair",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "chinese-sofa",
+   "title": "Chinese Sofa",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/chinese_sofa",
+   "author": "Kirill Sannikov",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 5983,
+   "light": {
+    "file": "models/chinese-sofa.glb",
+    "kb": 99,
+    "triangles": 704,
+    "size_m": [
+     2.285,
+     0.86,
+     0.969
+    ]
+   },
+   "detail": {
+    "file": "models/chinese-sofa.detail.glb",
+    "kb": 315,
+    "triangles": 704,
+    "size_m": [
+     2.285,
+     0.86,
+     0.969
+    ]
+   },
+   "materials": [
+    {
+     "name": "chinese_sofa",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "chinese-stool",
+   "title": "Chinese Stool",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/chinese_stool",
+   "author": "Kirill Sannikov",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 6680,
+   "light": {
+    "file": "models/chinese-stool.glb",
+    "kb": 109,
+    "triangles": 1090,
+    "size_m": [
+     0.599,
+     0.631,
+     0.506
+    ]
+   },
+   "detail": {
+    "file": "models/chinese-stool.detail.glb",
+    "kb": 363,
+    "triangles": 1090,
+    "size_m": [
+     0.599,
+     0.631,
+     0.506
+    ]
+   },
+   "materials": [
+    {
+     "name": "chinese_stool",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "painted-wooden-chair-02",
+   "title": "Painted Wooden Chair 02",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/painted_wooden_chair_02",
+   "author": "Kirill Sannikov",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 9155,
+   "light": {
+    "file": "models/painted-wooden-chair-02.glb",
+    "kb": 183,
+    "triangles": 1246,
+    "size_m": [
+     0.639,
+     1.264,
+     0.662
+    ]
+   },
+   "detail": {
+    "file": "models/painted-wooden-chair-02.detail.glb",
+    "kb": 697,
+    "triangles": 1246,
+    "size_m": [
+     0.639,
+     1.264,
+     0.662
+    ]
+   },
+   "materials": [
+    {
+     "name": "painted_wooden_chair_02",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "vintage-day-bed",
+   "title": "Vintage Day Bed",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/vintage_day_bed",
+   "author": "Aron Łyczek",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 8601,
+   "light": {
+    "file": "models/vintage-day-bed.glb",
+    "kb": 274,
+    "triangles": 2715,
+    "size_m": [
+     1.973,
+     1.127,
+     0.855
+    ]
+   },
+   "detail": {
+    "file": "models/vintage-day-bed.detail.glb",
+    "kb": 884,
+    "triangles": 2715,
+    "size_m": [
+     1.973,
+     1.127,
+     0.855
+    ]
+   },
+   "materials": [
+    {
+     "name": "vintage_day_bed",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "modern-coffee-table-01",
+   "title": "Modern Coffee Table 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/modern_coffee_table_01",
+   "author": "Amin",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 4591,
+   "light": {
+    "file": "models/modern-coffee-table-01.glb",
+    "kb": 130,
+    "triangles": 4504,
+    "size_m": [
+     0.6,
+     0.39,
+     1.202
+    ]
+   },
+   "detail": {
+    "file": "models/modern-coffee-table-01.detail.glb",
+    "kb": 394,
+    "triangles": 4504,
+    "size_m": [
+     0.6,
+     0.39,
+     1.202
+    ]
+   },
+   "materials": [
+    {
+     "name": "modern_coffee_table_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "modern-coffee-table-02",
+   "title": "Modern Coffee Table 02",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/modern_coffee_table_02",
+   "author": "Amin",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 9238,
+   "light": {
+    "file": "models/modern-coffee-table-02.glb",
+    "kb": 455,
+    "triangles": 13645,
+    "size_m": [
+     1.199,
+     0.369,
+     1.2
+    ]
+   },
+   "detail": {
+    "file": "models/modern-coffee-table-02.detail.glb",
+    "kb": 993,
+    "triangles": 13645,
+    "size_m": [
+     1.199,
+     0.369,
+     1.2
+    ]
+   },
+   "materials": [
+    {
+     "name": "modern_coffee_table_02_base",
+     "textured": true
+    },
+    {
+     "name": "modern_coffee_table_02_wood",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "coffee-table-round-01",
+   "title": "Coffee Table Round 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/coffee_table_round_01",
+   "author": "Ulan Cabanilla",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 5531,
+   "light": {
+    "file": "models/coffee-table-round-01.glb",
+    "kb": 128,
+    "triangles": 4044,
+    "size_m": [
+     1.301,
+     0.491,
+     1.301
+    ]
+   },
+   "detail": {
+    "file": "models/coffee-table-round-01.detail.glb",
+    "kb": 323,
+    "triangles": 4044,
+    "size_m": [
+     1.301,
+     0.491,
+     1.301
+    ]
+   },
+   "materials": [
+    {
+     "name": "coffee_table_round_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "coffee-table-01",
+   "title": "Coffee Table 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/CoffeeTable_01",
+   "author": "Fernando Quinn",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 2181,
+   "light": {
+    "file": "models/coffee-table-01.glb",
+    "kb": 276,
+    "triangles": 10404,
+    "size_m": [
+     1.54,
+     0.523,
+     0.973
+    ]
+   },
+   "detail": {
+    "file": "models/coffee-table-01.detail.glb",
+    "kb": 625,
+    "triangles": 10404,
+    "size_m": [
+     1.54,
+     0.523,
+     0.973
+    ]
+   },
+   "materials": [
+    {
+     "name": "CoffeeTable_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "industrial-coffee-table",
+   "title": "Industrial Coffee Table",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/industrial_coffee_table",
+   "author": "Ulan Cabanilla",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 8088,
+   "light": {
+    "file": "models/industrial-coffee-table.glb",
+    "kb": 370,
+    "triangles": 25000,
+    "size_m": [
+     0.778,
+     0.638,
+     0.758
+    ]
+   },
+   "detail": {
+    "file": "models/industrial-coffee-table.detail.glb",
+    "kb": 826,
+    "triangles": 41300,
+    "size_m": [
+     0.778,
+     0.638,
+     0.758
+    ]
+   },
+   "materials": [
+    {
+     "name": "industrial_coffee_table",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "side-table-01",
+   "title": "Side Table 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/side_table_01",
+   "author": "James Ray Cock",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 1518,
+   "light": {
+    "file": "models/side-table-01.glb",
+    "kb": 157,
+    "triangles": 2756,
+    "size_m": [
+     0.55,
+     0.551,
+     0.45
+    ]
+   },
+   "detail": {
+    "file": "models/side-table-01.detail.glb",
+    "kb": 484,
+    "triangles": 2756,
+    "size_m": [
+     0.55,
+     0.551,
+     0.45
+    ]
+   },
+   "materials": [
+    {
+     "name": "side_table_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "side-table-tall-01",
+   "title": "Side Table Tall 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/side_table_tall_01",
+   "author": "James Ray Cock",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 4989,
+   "light": {
+    "file": "models/side-table-tall-01.glb",
+    "kb": 138,
+    "triangles": 6408,
+    "size_m": [
+     0.384,
+     0.761,
+     0.384
+    ]
+   },
+   "detail": {
+    "file": "models/side-table-tall-01.detail.glb",
+    "kb": 307,
+    "triangles": 6408,
+    "size_m": [
+     0.384,
+     0.761,
+     0.384
+    ]
+   },
+   "materials": [
+    {
+     "name": "side_table_tall_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "small-wooden-table-01",
+   "title": "Small Wooden Table 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/small_wooden_table_01",
+   "author": "Ulan Cabanilla",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 1352,
+   "light": {
+    "file": "models/small-wooden-table-01.glb",
+    "kb": 116,
+    "triangles": 3410,
+    "size_m": [
+     0.916,
+     0.533,
+     0.44
+    ]
+   },
+   "detail": {
+    "file": "models/small-wooden-table-01.detail.glb",
+    "kb": 429,
+    "triangles": 3410,
+    "size_m": [
+     0.916,
+     0.533,
+     0.44
+    ]
+   },
+   "materials": [
+    {
+     "name": "small_wooden_table_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "round-wooden-table-01",
+   "title": "Round Wooden Table 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/round_wooden_table_01",
+   "author": "Ulan Cabanilla",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 1287,
+   "light": {
+    "file": "models/round-wooden-table-01.glb",
+    "kb": 164,
+    "triangles": 8640,
+    "size_m": [
+     1.399,
+     1.005,
+     1.399
+    ]
+   },
+   "detail": {
+    "file": "models/round-wooden-table-01.detail.glb",
+    "kb": 334,
+    "triangles": 8640,
+    "size_m": [
+     1.399,
+     1.005,
+     1.399
+    ]
+   },
+   "materials": [
+    {
+     "name": "round_wooden_table_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "round-wooden-table-02",
+   "title": "Round Wooden Table 02",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/round_wooden_table_02",
+   "author": "Ulan Cabanilla",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 6605,
+   "light": {
+    "file": "models/round-wooden-table-02.glb",
+    "kb": 149,
+    "triangles": 4254,
+    "size_m": [
+     0.796,
+     0.746,
+     0.796
+    ]
+   },
+   "detail": {
+    "file": "models/round-wooden-table-02.detail.glb",
+    "kb": 354,
+    "triangles": 4254,
+    "size_m": [
+     0.796,
+     0.746,
+     0.796
+    ]
+   },
+   "materials": [
+    {
+     "name": "round_wooden_table_02",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "wooden-table-02",
+   "title": "Wooden Table 02",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/wooden_table_02",
+   "author": "Serhii Khromov",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 1902,
+   "light": {
+    "file": "models/wooden-table-02.glb",
+    "kb": 138,
+    "triangles": 196,
+    "size_m": [
+     1.134,
+     0.8,
+     0.706
+    ]
+   },
+   "detail": {
+    "file": "models/wooden-table-02.detail.glb",
+    "kb": 522,
+    "triangles": 196,
+    "size_m": [
+     1.134,
+     0.8,
+     0.706
+    ]
+   },
+   "materials": [
+    {
+     "name": "wooden_table_02",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "chinese-tea-table",
+   "title": "Chinese Tea Table",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/chinese_tea_table",
+   "author": "Kirill Sannikov",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 5889,
+   "light": {
+    "file": "models/chinese-tea-table.glb",
+    "kb": 105,
+    "triangles": 2508,
+    "size_m": [
+     0.841,
+     0.499,
+     0.836
+    ]
+   },
+   "detail": {
+    "file": "models/chinese-tea-table.detail.glb",
+    "kb": 268,
+    "triangles": 2508,
+    "size_m": [
+     0.841,
+     0.499,
+     0.836
+    ]
+   },
+   "materials": [
+    {
+     "name": "chinese_tea_table",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "chinese-console-table",
+   "title": "Chinese Console Table",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/chinese_console_table",
+   "author": "Kirill Sannikov",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 8224,
+   "light": {
+    "file": "models/chinese-console-table.glb",
+    "kb": 379,
+    "triangles": 13648,
+    "size_m": [
+     1.72,
+     0.661,
+     0.339
+    ]
+   },
+   "detail": {
+    "file": "models/chinese-console-table.detail.glb",
+    "kb": 771,
+    "triangles": 13648,
+    "size_m": [
+     1.72,
+     0.661,
+     0.339
+    ]
+   },
+   "materials": [
+    {
+     "name": "chinese_console_table",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "classic-console-01",
+   "title": "Classic Console 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/ClassicConsole_01",
+   "author": "Kirill Sannikov",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 1994,
+   "light": {
+    "file": "models/classic-console-01.glb",
+    "kb": 243,
+    "triangles": 7566,
+    "size_m": [
+     1.543,
+     0.949,
+     0.589
+    ]
+   },
+   "detail": {
+    "file": "models/classic-console-01.detail.glb",
+    "kb": 595,
+    "triangles": 7566,
+    "size_m": [
+     1.543,
+     0.949,
+     0.589
+    ]
+   },
+   "materials": [
+    {
+     "name": "ClassicConsole_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "classic-nightstand-01",
+   "title": "Classic Nightstand 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/ClassicNightstand_01",
+   "author": "Kirill Sannikov",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 1383,
+   "light": {
+    "file": "models/classic-nightstand-01.glb",
+    "kb": 104,
+    "triangles": 2002,
+    "size_m": [
+     0.568,
+     0.7,
+     0.424
+    ]
+   },
+   "detail": {
+    "file": "models/classic-nightstand-01.detail.glb",
+    "kb": 271,
+    "triangles": 2002,
+    "size_m": [
+     0.568,
+     0.7,
+     0.424
+    ]
+   },
+   "materials": [
+    {
+     "name": "ClassicNightstand_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "painted-wooden-nightstand",
+   "title": "Painted Wooden Nightstand",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/painted_wooden_nightstand",
+   "author": "Kirill Sannikov",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 8024,
+   "light": {
+    "file": "models/painted-wooden-nightstand.glb",
+    "kb": 133,
+    "triangles": 470,
+    "size_m": [
+     0.505,
+     0.616,
+     0.509
+    ]
+   },
+   "detail": {
+    "file": "models/painted-wooden-nightstand.detail.glb",
+    "kb": 458,
+    "triangles": 470,
+    "size_m": [
+     0.505,
+     0.616,
+     0.509
+    ]
+   },
+   "materials": [
+    {
+     "name": "painted_wooden_nightstand",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "metal-office-desk",
+   "title": "Metal Office Desk",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/metal_office_desk",
+   "author": "Ulan Cabanilla",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 5123,
+   "light": {
+    "file": "models/metal-office-desk.glb",
+    "kb": 150,
+    "triangles": 6898,
+    "size_m": [
+     2,
+     0.787,
+     0.947
+    ]
+   },
+   "detail": {
+    "file": "models/metal-office-desk.detail.glb",
+    "kb": 316,
+    "triangles": 6898,
+    "size_m": [
+     2,
+     0.787,
+     0.947
+    ]
+   },
+   "materials": [
+    {
+     "name": "metal_office_desk",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "modern-wooden-cabinet",
+   "title": "Modern Wooden Cabinet",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/modern_wooden_cabinet",
+   "author": "Patrik Pangerl",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 8028,
+   "light": {
+    "file": "models/modern-wooden-cabinet.glb",
+    "kb": 472,
+    "triangles": 24976,
+    "size_m": [
+     2.44,
+     0.68,
+     0.52
+    ]
+   },
+   "detail": {
+    "file": "models/modern-wooden-cabinet.detail.glb",
+    "kb": 880,
+    "triangles": 24976,
+    "size_m": [
+     2.44,
+     0.68,
+     0.52
+    ]
+   },
+   "materials": [
+    {
+     "name": "modern_wooden_cabinet",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "drawer-cabinet",
+   "title": "Drawer Cabinet",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/drawer_cabinet",
+   "author": "Ulan Cabanilla",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 2020,
+   "light": {
+    "file": "models/drawer-cabinet.glb",
+    "kb": 337,
+    "triangles": 24996,
+    "size_m": [
+     1.141,
+     1.881,
+     0.488
+    ]
+   },
+   "detail": {
+    "file": "models/drawer-cabinet.detail.glb",
+    "kb": 582,
+    "triangles": 26406,
+    "size_m": [
+     1.141,
+     1.881,
+     0.488
+    ]
+   },
+   "materials": [
+    {
+     "name": "drawer_cabinet",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "vintage-wooden-drawer-01",
+   "title": "Vintage Wooden Drawer 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/vintage_wooden_drawer_01",
+   "author": "James Ray Cock",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 6711,
+   "light": {
+    "file": "models/vintage-wooden-drawer-01.glb",
+    "kb": 214,
+    "triangles": 5184,
+    "size_m": [
+     1.715,
+     1.091,
+     1.007
+    ]
+   },
+   "detail": {
+    "file": "models/vintage-wooden-drawer-01.detail.glb",
+    "kb": 510,
+    "triangles": 5184,
+    "size_m": [
+     1.715,
+     1.091,
+     1.007
+    ]
+   },
+   "materials": [
+    {
+     "name": "vintage_wooden_drawer_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "wooden-display-shelves-01",
+   "title": "Wooden Display Shelves 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/wooden_display_shelves_01",
+   "author": "James Ray Cock",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 1378,
+   "light": {
+    "file": "models/wooden-display-shelves-01.glb",
+    "kb": 119,
+    "triangles": 3174,
+    "size_m": [
+     0.371,
+     1.556,
+     1.078
+    ]
+   },
+   "detail": {
+    "file": "models/wooden-display-shelves-01.detail.glb",
+    "kb": 307,
+    "triangles": 3174,
+    "size_m": [
+     0.371,
+     1.556,
+     1.078
+    ]
+   },
+   "materials": [
+    {
+     "name": "wooden_display_shelves_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "steel-frame-shelves-03",
+   "title": "Steel Frame Shelves 03",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/steel_frame_shelves_03",
+   "author": "Ulan Cabanilla",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 12884,
+   "light": {
+    "file": "models/steel-frame-shelves-03.glb",
+    "kb": 318,
+    "triangles": 8396,
+    "size_m": [
+     2.351,
+     2.312,
+     0.721
+    ]
+   },
+   "detail": {
+    "file": "models/steel-frame-shelves-03.detail.glb",
+    "kb": 1034,
+    "triangles": 8396,
+    "size_m": [
+     2.351,
+     2.312,
+     0.721
+    ]
+   },
+   "materials": [
+    {
+     "name": "steel_frame_shelves_03",
+     "textured": true
+    },
+    {
+     "name": "steel_frame_shelves_03_drawers",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "chinese-cabinet",
+   "title": "Chinese Cabinet",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/chinese_cabinet",
+   "author": "Kirill Sannikov",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 7051,
+   "light": {
+    "file": "models/chinese-cabinet.glb",
+    "kb": 300,
+    "triangles": 15668,
+    "size_m": [
+     1.263,
+     2.872,
+     0.545
+    ]
+   },
+   "detail": {
+    "file": "models/chinese-cabinet.detail.glb",
+    "kb": 597,
+    "triangles": 15668,
+    "size_m": [
+     1.263,
+     2.872,
+     0.545
+    ]
+   },
+   "materials": [
+    {
+     "name": "chinese_cabinet",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "chinese-commode",
+   "title": "Chinese Commode",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/chinese_commode",
+   "author": "Kirill Sannikov",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 6181,
+   "light": {
+    "file": "models/chinese-commode.glb",
+    "kb": 195,
+    "triangles": 6775,
+    "size_m": [
+     4.49,
+     2.02,
+     1.17
+    ]
+   },
+   "detail": {
+    "file": "models/chinese-commode.detail.glb",
+    "kb": 439,
+    "triangles": 6775,
+    "size_m": [
+     4.49,
+     2.02,
+     1.17
+    ]
+   },
+   "materials": [
+    {
+     "name": "chinese_commode",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "gothic-cabinet-01",
+   "title": "Gothic Cabinet 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/GothicCabinet_01",
+   "author": "Kirill Sannikov",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 2070,
+   "light": {
+    "file": "models/gothic-cabinet-01.glb",
+    "kb": 289,
+    "triangles": 12170,
+    "size_m": [
+     1.719,
+     2.361,
+     1.116
+    ]
+   },
+   "detail": {
+    "file": "models/gothic-cabinet-01.detail.glb",
+    "kb": 505,
+    "triangles": 12170,
+    "size_m": [
+     1.719,
+     2.361,
+     1.116
+    ]
+   },
+   "materials": [
+    {
+     "name": "GothicCabinet_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "gothic-commode-01",
+   "title": "Gothic Commode 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/GothicCommode_01",
+   "author": "Kirill Sannikov",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 1627,
+   "light": {
+    "file": "models/gothic-commode-01.glb",
+    "kb": 161,
+    "triangles": 3897,
+    "size_m": [
+     1.201,
+     1.212,
+     0.581
+    ]
+   },
+   "detail": {
+    "file": "models/gothic-commode-01.detail.glb",
+    "kb": 375,
+    "triangles": 3897,
+    "size_m": [
+     1.201,
+     1.212,
+     0.581
+    ]
+   },
+   "materials": [
+    {
+     "name": "GothicCommode_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "gothic-bed-01",
+   "title": "Gothic Bed 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/GothicBed_01",
+   "author": "Kirill Sannikov",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 2153,
+   "light": {
+    "file": "models/gothic-bed-01.glb",
+    "kb": 344,
+    "triangles": 18745,
+    "size_m": [
+     1.494,
+     1.534,
+     2.04
+    ]
+   },
+   "detail": {
+    "file": "models/gothic-bed-01.detail.glb",
+    "kb": 568,
+    "triangles": 18745,
+    "size_m": [
+     1.494,
+     1.534,
+     2.04
+    ]
+   },
+   "materials": [
+    {
+     "name": "GothicBed_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "ornate-mirror-01",
+   "title": "Ornate Mirror 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/ornate_mirror_01",
+   "author": "James Ray Cock",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 1294,
+   "light": {
+    "file": "models/ornate-mirror-01.glb",
+    "kb": 209,
+    "triangles": 14246,
+    "size_m": [
+     0.487,
+     0.744,
+     0.026
+    ]
+   },
+   "detail": {
+    "file": "models/ornate-mirror-01.detail.glb",
+    "kb": 365,
+    "triangles": 14246,
+    "size_m": [
+     0.487,
+     0.744,
+     0.026
+    ]
+   },
+   "materials": [
+    {
+     "name": "ornate_mirror_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "chinese-screen-panels",
+   "title": "Chinese Screen Panels",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/chinese_screen_panels",
+   "author": "Kirill Sannikov",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 6161,
+   "light": {
+    "file": "models/chinese-screen-panels.glb",
+    "kb": 174,
+    "triangles": 784,
+    "size_m": [
+     1.294,
+     1.603,
+     0.377
+    ]
+   },
+   "detail": {
+    "file": "models/chinese-screen-panels.detail.glb",
+    "kb": 560,
+    "triangles": 784,
+    "size_m": [
+     1.294,
+     1.603,
+     0.377
+    ]
+   },
+   "materials": [
+    {
+     "name": "chinese_screen_panels",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "wooden-table-03",
+   "title": "Wooden Table 03",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/WoodenTable_03",
+   "author": "Gabriel Radić",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 1897,
+   "light": {
+    "file": "models/wooden-table-03.glb",
+    "kb": 175,
+    "triangles": 2298,
+    "size_m": [
+     1.327,
+     0.83,
+     0.575
+    ]
+   },
+   "detail": {
+    "file": "models/wooden-table-03.detail.glb",
+    "kb": 480,
+    "triangles": 2298,
+    "size_m": [
+     1.327,
+     0.83,
+     0.575
+    ]
+   },
+   "materials": [
+    {
+     "name": "WoodenTable_03",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "chandelier-01",
+   "title": "Chandelier 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/Chandelier_01",
+   "author": "Kirill Sannikov",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 2089,
+   "light": {
+    "file": "models/chandelier-01.glb",
+    "kb": 369,
+    "triangles": 24999,
+    "size_m": [
+     0.746,
+     0.798,
+     0.816
+    ]
+   },
+   "detail": {
+    "file": "models/chandelier-01.detail.glb",
+    "kb": 548,
+    "triangles": 26860,
+    "size_m": [
+     0.746,
+     0.798,
+     0.816
+    ]
+   },
+   "materials": [
+    {
+     "name": "basecolor_classic_chandelier_1",
+     "textured": true
+    },
+    {
+     "name": "lamps_classic_chandelier_1",
+     "textured": false
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "chandelier-03",
+   "title": "Chandelier 03",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/Chandelier_03",
+   "author": "Kirill Sannikov",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 2612,
+   "light": {
+    "file": "models/chandelier-03.glb",
+    "kb": 390,
+    "triangles": 24998,
+    "size_m": [
+     0.78,
+     1.041,
+     0.785
+    ]
+   },
+   "detail": {
+    "file": "models/chandelier-03.detail.glb",
+    "kb": 711,
+    "triangles": 29301,
+    "size_m": [
+     0.78,
+     1.041,
+     0.785
+    ]
+   },
+   "materials": [
+    {
+     "name": "Chandelier_03",
+     "textured": true
+    },
+    {
+     "name": "Chandelier_03_glass",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "chinese-chandelier",
+   "title": "Chinese Chandelier",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/chinese_chandelier",
+   "author": "Kirill Sannikov",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 6376,
+   "light": {
+    "file": "models/chinese-chandelier.glb",
+    "kb": 247,
+    "triangles": 7828,
+    "size_m": [
+     0.878,
+     0.748,
+     0.879
+    ]
+   },
+   "detail": {
+    "file": "models/chinese-chandelier.detail.glb",
+    "kb": 526,
+    "triangles": 7828,
+    "size_m": [
+     0.878,
+     0.748,
+     0.879
+    ]
+   },
+   "materials": [
+    {
+     "name": "chinese_chandelier",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "modern-ceiling-lamp-01",
+   "title": "Modern Ceiling Lamp 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+   "author": "James Ray Cock",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 1048,
+   "light": {
+    "file": "models/modern-ceiling-lamp-01.glb",
+    "kb": 115,
+    "triangles": 5602,
+    "size_m": [
+     0.432,
+     0.952,
+     0.432
+    ]
+   },
+   "detail": {
+    "file": "models/modern-ceiling-lamp-01.detail.glb",
+    "kb": 225,
+    "triangles": 5602,
+    "size_m": [
+     0.432,
+     0.952,
+     0.432
+    ]
+   },
+   "materials": [
+    {
+     "name": "modern_ceiling_lamp_01_glass",
+     "textured": true
+    },
+    {
+     "name": "modern_ceiling_globe",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "hanging-industrial-lamp",
+   "title": "Hanging Industrial Lamp",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/hanging_industrial_lamp",
+   "author": "Kuutti Siitonen",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 11694,
+   "light": {
+    "file": "models/hanging-industrial-lamp.glb",
+    "kb": 323,
+    "triangles": 9530,
+    "size_m": [
+     0.55,
+     1.355,
+     0.55
+    ]
+   },
+   "detail": {
+    "file": "models/hanging-industrial-lamp.detail.glb",
+    "kb": 873,
+    "triangles": 9530,
+    "size_m": [
+     0.55,
+     1.355,
+     0.55
+    ]
+   },
+   "materials": [
+    {
+     "name": "hanging_industrial_lamp",
+     "textured": true
+    },
+    {
+     "name": "hanging_industrial_lamp_glass",
+     "textured": false
+    }
+   ],
+   "extensions": [
+    "KHR_materials_emissive_strength"
+   ],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "industrial-pipe-lamp",
+   "title": "Industrial Pipe Lamp",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/industrial_pipe_lamp",
+   "author": "Mateusz Sadek",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 8544,
+   "light": {
+    "file": "models/industrial-pipe-lamp.glb",
+    "kb": 281,
+    "triangles": 8626,
+    "size_m": [
+     0.183,
+     0.364,
+     0.262
+    ]
+   },
+   "detail": {
+    "file": "models/industrial-pipe-lamp.detail.glb",
+    "kb": 820,
+    "triangles": 8626,
+    "size_m": [
+     0.183,
+     0.364,
+     0.262
+    ]
+   },
+   "materials": [
+    {
+     "name": "industrial_pipe_lamp",
+     "textured": true
+    },
+    {
+     "name": "industrial_pipe_lamp_glass",
+     "textured": true
+    }
+   ],
+   "extensions": [
+    "KHR_materials_emissive_strength"
+   ],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "desk-lamp-arm-01",
+   "title": "Desk Lamp Arm 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/desk_lamp_arm_01",
+   "author": "Yann Kervran, Kuutti Siitonen",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 8274,
+   "light": {
+    "file": "models/desk-lamp-arm-01.glb",
+    "kb": 438,
+    "triangles": 24102,
+    "size_m": [
+     0.202,
+     0.893,
+     0.614
+    ]
+   },
+   "detail": {
+    "file": "models/desk-lamp-arm-01.detail.glb",
+    "kb": 872,
+    "triangles": 24102,
+    "size_m": [
+     0.202,
+     0.893,
+     0.614
+    ]
+   },
+   "materials": [
+    {
+     "name": "desk_lamp_arm_01",
+     "textured": true
+    },
+    {
+     "name": "desk_lamp_arm_01_light",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "ceramic-vase-01",
+   "title": "Ceramic Vase 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/ceramic_vase_01",
+   "author": "James Ray Cock",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "S",
+   "raw_kb": 409,
+   "light": {
+    "file": "models/ceramic-vase-01.glb",
+    "kb": 103,
+    "triangles": 10000,
+    "size_m": [
+     0.204,
+     0.4,
+     0.204
+    ]
+   },
+   "detail": {
+    "file": "models/ceramic-vase-01.detail.glb",
+    "kb": 126,
+    "triangles": 10296,
+    "size_m": [
+     0.204,
+     0.4,
+     0.204
+    ]
+   },
+   "materials": [
+    {
+     "name": "ceramic_vase_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif, 1024 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "ceramic-vase-02",
+   "title": "Ceramic Vase 02",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/ceramic_vase_02",
+   "author": "James Ray Cock",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "S",
+   "raw_kb": 733,
+   "light": {
+    "file": "models/ceramic-vase-02.glb",
+    "kb": 146,
+    "triangles": 10000,
+    "size_m": [
+     0.218,
+     0.309,
+     0.218
+    ]
+   },
+   "detail": {
+    "file": "models/ceramic-vase-02.detail.glb",
+    "kb": 311,
+    "triangles": 11128,
+    "size_m": [
+     0.218,
+     0.309,
+     0.218
+    ]
+   },
+   "materials": [
+    {
+     "name": "ceramic_vase_02",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif, 1024 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "ceramic-vase-03",
+   "title": "Ceramic Vase 03",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/ceramic_vase_03",
+   "author": "James Ray Cock",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "S",
+   "raw_kb": 747,
+   "light": {
+    "file": "models/ceramic-vase-03.glb",
+    "kb": 150,
+    "triangles": 10000,
+    "size_m": [
+     0.112,
+     0.414,
+     0.112
+    ]
+   },
+   "detail": {
+    "file": "models/ceramic-vase-03.detail.glb",
+    "kb": 333,
+    "triangles": 11136,
+    "size_m": [
+     0.112,
+     0.414,
+     0.112
+    ]
+   },
+   "materials": [
+    {
+     "name": "ceramic_vase_03",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif, 1024 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "ceramic-vase-04",
+   "title": "Ceramic Vase 04",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/ceramic_vase_04",
+   "author": "James Ray Cock",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "S",
+   "raw_kb": 582,
+   "light": {
+    "file": "models/ceramic-vase-04.glb",
+    "kb": 122,
+    "triangles": 9000,
+    "size_m": [
+     0.181,
+     0.342,
+     0.181
+    ]
+   },
+   "detail": {
+    "file": "models/ceramic-vase-04.detail.glb",
+    "kb": 219,
+    "triangles": 9000,
+    "size_m": [
+     0.181,
+     0.342,
+     0.181
+    ]
+   },
+   "materials": [
+    {
+     "name": "ceramic_vase_04",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif, 1024 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "antique-ceramic-vase-01",
+   "title": "Antique Ceramic Vase 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/antique_ceramic_vase_01",
+   "author": "James Ray Cock",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "S",
+   "raw_kb": 514,
+   "light": {
+    "file": "models/antique-ceramic-vase-01.glb",
+    "kb": 123,
+    "triangles": 9408,
+    "size_m": [
+     0.255,
+     0.44,
+     0.255
+    ]
+   },
+   "detail": {
+    "file": "models/antique-ceramic-vase-01.detail.glb",
+    "kb": 203,
+    "triangles": 9408,
+    "size_m": [
+     0.255,
+     0.44,
+     0.255
+    ]
+   },
+   "materials": [
+    {
+     "name": "antique_ceramic_vase_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif, 1024 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "brass-vase-01",
+   "title": "Brass Vase 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/brass_vase_01",
+   "author": "Rico Cilliers",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "S",
+   "raw_kb": 822,
+   "light": {
+    "file": "models/brass-vase-01.glb",
+    "kb": 124,
+    "triangles": 10000,
+    "size_m": [
+     0.227,
+     0.692,
+     0.227
+    ]
+   },
+   "detail": {
+    "file": "models/brass-vase-01.detail.glb",
+    "kb": 287,
+    "triangles": 21440,
+    "size_m": [
+     0.227,
+     0.692,
+     0.227
+    ]
+   },
+   "materials": [
+    {
+     "name": "brass_vase_001",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif, 1024 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "brass-vase-03",
+   "title": "Brass Vase 03",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/brass_vase_03",
+   "author": "Rico Cilliers",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "S",
+   "raw_kb": 1545,
+   "light": {
+    "file": "models/brass-vase-03.glb",
+    "kb": 87,
+    "triangles": 2616,
+    "size_m": [
+     0.083,
+     0.2,
+     0.083
+    ]
+   },
+   "detail": {
+    "file": "models/brass-vase-03.detail.glb",
+    "kb": 192,
+    "triangles": 2616,
+    "size_m": [
+     0.083,
+     0.2,
+     0.083
+    ]
+   },
+   "materials": [
+    {
+     "name": "brass_vase_03",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif, 1024 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "marble-bust-01",
+   "title": "Marble Bust 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/marble_bust_01",
+   "author": "Rico Cilliers",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "S",
+   "raw_kb": 877,
+   "light": {
+    "file": "models/marble-bust-01.glb",
+    "kb": 180,
+    "triangles": 10000,
+    "size_m": [
+     0.272,
+     0.515,
+     0.3
+    ]
+   },
+   "detail": {
+    "file": "models/marble-bust-01.detail.glb",
+    "kb": 395,
+    "triangles": 17456,
+    "size_m": [
+     0.272,
+     0.515,
+     0.3
+    ]
+   },
+   "materials": [
+    {
+     "name": "marble_bust_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif, 1024 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "horse-statue-01",
+   "title": "Horse Statue 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/horse_statue_01",
+   "author": "Rico Cilliers",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "S",
+   "raw_kb": 1254,
+   "light": {
+    "file": "models/horse-statue-01.glb",
+    "kb": 174,
+    "triangles": 9999,
+    "size_m": [
+     0.163,
+     0.22,
+     0.108
+    ]
+   },
+   "detail": {
+    "file": "models/horse-statue-01.detail.glb",
+    "kb": 409,
+    "triangles": 22388,
+    "size_m": [
+     0.163,
+     0.22,
+     0.108
+    ]
+   },
+   "materials": [
+    {
+     "name": "horse_statue_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif, 1024 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "bronze-whale-statue",
+   "title": "Bronze Whale Statue",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/bronze_whale_statue",
+   "author": "Tina",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "S",
+   "raw_kb": 2139,
+   "light": {
+    "file": "models/bronze-whale-statue.glb",
+    "kb": 134,
+    "triangles": 3816,
+    "size_m": [
+     0.932,
+     1.073,
+     1.366
+    ]
+   },
+   "detail": {
+    "file": "models/bronze-whale-statue.detail.glb",
+    "kb": 359,
+    "triangles": 3816,
+    "size_m": [
+     0.932,
+     1.073,
+     1.366
+    ]
+   },
+   "materials": [
+    {
+     "name": "bronze_whale_statue",
+     "textured": true
+    }
+   ],
+   "extensions": [
+    "KHR_materials_specular"
+   ],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif, 1024 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "mantel-clock-01",
+   "title": "Mantel Clock 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/mantel_clock_01",
+   "author": "Yann Kervran, Rico Cilliers",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "S",
+   "raw_kb": 2370,
+   "light": {
+    "file": "models/mantel-clock-01.glb",
+    "kb": 177,
+    "triangles": 9999,
+    "size_m": [
+     0.342,
+     0.16,
+     0.126
+    ]
+   },
+   "detail": {
+    "file": "models/mantel-clock-01.detail.glb",
+    "kb": 433,
+    "triangles": 25721,
+    "size_m": [
+     0.342,
+     0.16,
+     0.126
+    ]
+   },
+   "materials": [
+    {
+     "name": "mantel_clock_01",
+     "textured": true
+    },
+    {
+     "name": "mantel_clock_01_glass",
+     "textured": true
+    }
+   ],
+   "extensions": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_ior",
+    "KHR_materials_specular"
+   ],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif, 1024 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "wooden-bowl-01",
+   "title": "Wooden Bowl 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/wooden_bowl_01",
+   "author": "Oliver Harries",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "S",
+   "raw_kb": 1781,
+   "light": {
+    "file": "models/wooden-bowl-01.glb",
+    "kb": 145,
+    "triangles": 10000,
+    "size_m": [
+     0.313,
+     0.094,
+     0.309
+    ]
+   },
+   "detail": {
+    "file": "models/wooden-bowl-01.detail.glb",
+    "kb": 347,
+    "triangles": 14122,
+    "size_m": [
+     0.313,
+     0.094,
+     0.309
+    ]
+   },
+   "materials": [
+    {
+     "name": "wooden_bowl_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif, 1024 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "vintage-oil-lamp",
+   "title": "Vintage Oil Lamp",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/vintage_oil_lamp",
+   "author": "Monsta3D",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "S",
+   "raw_kb": 2021,
+   "light": {
+    "file": "models/vintage-oil-lamp.glb",
+    "kb": 160,
+    "triangles": 7208,
+    "size_m": [
+     0.22,
+     0.802,
+     0.22
+    ]
+   },
+   "detail": {
+    "file": "models/vintage-oil-lamp.detail.glb",
+    "kb": 300,
+    "triangles": 7208,
+    "size_m": [
+     0.22,
+     0.802,
+     0.22
+    ]
+   },
+   "materials": [
+    {
+     "name": "vintage_oil_lamp_glass",
+     "textured": true
+    },
+    {
+     "name": "vintage_oil_lamp",
+     "textured": true
+    },
+    {
+     "name": "vintage_oil_lamp_flame",
+     "textured": true
+    }
+   ],
+   "extensions": [
+    "KHR_materials_ior",
+    "KHR_materials_specular"
+   ],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif, 1024 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "chess-set",
+   "title": "Chess Set",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/chess_set",
+   "author": "Riley Queen",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "S",
+   "raw_kb": 6820,
+   "light": {
+    "file": "models/chess-set.glb",
+    "kb": 377,
+    "triangles": 6631,
+    "size_m": [
+     0.553,
+     0.112,
+     0.552
+    ]
+   },
+   "detail": {
+    "file": "models/chess-set.detail.glb",
+    "kb": 1047,
+    "triangles": 39812,
+    "size_m": [
+     0.553,
+     0.112,
+     0.553
+    ]
+   },
+   "materials": [
+    {
+     "name": "chess_set_pieces_white",
+     "textured": true
+    },
+    {
+     "name": "chess_set_board",
+     "textured": true
+    },
+    {
+     "name": "chess_set_pieces_black",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif, 1024 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "potted-plant-01",
+   "title": "Potted Plant 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/potted_plant_01",
+   "author": "Rico Cilliers",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "D",
+   "raw_kb": 6177,
+   "light": {
+    "file": "models/potted-plant-01.glb",
+    "kb": 310,
+    "triangles": 13473,
+    "size_m": [
+     0.587,
+     1.336,
+     0.634
+    ]
+   },
+   "detail": null,
+   "materials": [
+    {
+     "name": "potted_plant_01_pot",
+     "textured": true
+    },
+    {
+     "name": "potted_plant_01_leaves",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "potted-plant-02",
+   "title": "Potted Plant 02",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/potted_plant_02",
+   "author": "Rico Cilliers",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "D",
+   "raw_kb": 2573,
+   "light": {
+    "file": "models/potted-plant-02.glb",
+    "kb": 246,
+    "triangles": 11986,
+    "size_m": [
+     0.701,
+     0.84,
+     0.656
+    ]
+   },
+   "detail": null,
+   "materials": [
+    {
+     "name": "potted_plant_02_pot",
+     "textured": true
+    },
+    {
+     "name": "potted_plant_02_leaves",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "potted-plant-04",
+   "title": "Potted Plant 04",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/potted_plant_04",
+   "author": "James Ray Cock",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "D",
+   "raw_kb": 2073,
+   "light": {
+    "file": "models/potted-plant-04.glb",
+    "kb": 156,
+    "triangles": 8929,
+    "size_m": [
+     0.168,
+     0.267,
+     0.185
+    ]
+   },
+   "detail": null,
+   "materials": [
+    {
+     "name": "potted_plant_04",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "book-encyclopedia-set-01",
+   "title": "Book Encyclopedia Set 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/book_encyclopedia_set_01",
+   "author": "John Malcolm",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "D",
+   "raw_kb": 3185,
+   "light": {
+    "file": "models/book-encyclopedia-set-01.glb",
+    "kb": 468,
+    "triangles": 27806,
+    "size_m": [
+     0.551,
+     0.237,
+     0.163
+    ]
+   },
+   "detail": null,
+   "materials": [
+    {
+     "name": "book_encyclopedia_set_01_cover",
+     "textured": true
+    },
+    {
+     "name": "book_encyclopedia_set_01_paper",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "hanging-picture-frame-01",
+   "title": "Hanging Picture Frame 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/hanging_picture_frame_01",
+   "author": "James Ray Cock",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "D",
+   "raw_kb": 388,
+   "light": {
+    "file": "models/hanging-picture-frame-01.glb",
+    "kb": 55,
+    "triangles": 2586,
+    "size_m": [
+     0.594,
+     0.841,
+     0.016
+    ]
+   },
+   "detail": null,
+   "materials": [
+    {
+     "name": "hanging_picture_frame_01_glass",
+     "textured": true
+    },
+    {
+     "name": "hanging_picture_frame_01_artwork",
+     "textured": true
+    },
+    {
+     "name": "hanging_picture_frame_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "hanging-picture-frame-02",
+   "title": "Hanging Picture Frame 02",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/hanging_picture_frame_02",
+   "author": "James Ray Cock",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "D",
+   "raw_kb": 680,
+   "light": {
+    "file": "models/hanging-picture-frame-02.glb",
+    "kb": 91,
+    "triangles": 3678,
+    "size_m": [
+     0.752,
+     0.5,
+     0.033
+    ]
+   },
+   "detail": null,
+   "materials": [
+    {
+     "name": "hanging_picture_frame_02_artwork",
+     "textured": true
+    },
+    {
+     "name": "hanging_picture_frame_02",
+     "textured": true
+    },
+    {
+     "name": "hanging_picture_frame_02_glass",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "standing-picture-frame-01",
+   "title": "Standing Picture Frame 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/standing_picture_frame_01",
+   "author": "James Ray Cock",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "D",
+   "raw_kb": 437,
+   "light": {
+    "file": "models/standing-picture-frame-01.glb",
+    "kb": 56,
+    "triangles": 1634,
+    "size_m": [
+     0.1,
+     0.25,
+     0.201
+    ]
+   },
+   "detail": null,
+   "materials": [
+    {
+     "name": "standing_picture_frame_01_glass",
+     "textured": true
+    },
+    {
+     "name": "standing_picture_frame_01_artwork",
+     "textured": true
+    },
+    {
+     "name": "standing_picture_frame_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "standing-picture-frame-02",
+   "title": "Standing Picture Frame 02",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/standing_picture_frame_02",
+   "author": "James Ray Cock",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "D",
+   "raw_kb": 556,
+   "light": {
+    "file": "models/standing-picture-frame-02.glb",
+    "kb": 83,
+    "triangles": 2986,
+    "size_m": [
+     0.102,
+     0.266,
+     0.217
+    ]
+   },
+   "detail": null,
+   "materials": [
+    {
+     "name": "standing_picture_frame_02_artwork",
+     "textured": true
+    },
+    {
+     "name": "standing_picture_frame_02",
+     "textured": true
+    },
+    {
+     "name": "standing_picture_frame_02_glass",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "fancy-picture-frame-01",
+   "title": "Fancy Picture Frame 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/fancy_picture_frame_01",
+   "author": "Rob Tuytel, Rico Cilliers",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "D",
+   "raw_kb": 724,
+   "light": {
+    "file": "models/fancy-picture-frame-01.glb",
+    "kb": 68,
+    "triangles": 938,
+    "size_m": [
+     0.603,
+     0.464,
+     0.02
+    ]
+   },
+   "detail": null,
+   "materials": [
+    {
+     "name": "fancy_picture_frame_01",
+     "textured": true
+    },
+    {
+     "name": "fancy_picture_frame_01_canvas",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "throw-pillows-01",
+   "title": "Throw Pillows 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/throw_pillows_01",
+   "author": "Serhii Khromov",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "D",
+   "raw_kb": 1166,
+   "light": {
+    "file": "models/throw-pillows-01.glb",
+    "kb": 147,
+    "triangles": 6362,
+    "size_m": [
+     0.94,
+     0.45,
+     0.452
+    ]
+   },
+   "detail": null,
+   "materials": [
+    {
+     "name": "throw_pillows_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "wicker-basket-01",
+   "title": "Wicker Basket 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/wicker_basket_01",
+   "author": "Kuutti Siitonen",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "D",
+   "raw_kb": 2666,
+   "light": {
+    "file": "models/wicker-basket-01.glb",
+    "kb": 197,
+    "triangles": 12000,
+    "size_m": [
+     0.383,
+     0.117,
+     0.295
+    ]
+   },
+   "detail": null,
+   "materials": [
+    {
+     "name": "wicker_basket_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "ceramic-pot",
+   "title": "Ceramic Pot",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/ceramic_pot",
+   "author": "Aron Łyczek",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "D",
+   "raw_kb": 1603,
+   "light": {
+    "file": "models/ceramic-pot.glb",
+    "kb": 83,
+    "triangles": 3592,
+    "size_m": [
+     0.656,
+     0.372,
+     0.502
+    ]
+   },
+   "detail": null,
+   "materials": [
+    {
+     "name": "ceramic_pot",
+     "textured": true
+    }
+   ],
+   "extensions": [
+    "KHR_materials_specular"
+   ],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "carved-wooden-plate",
+   "title": "Carved Wooden Plate",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/carved_wooden_plate",
+   "author": "Jan Martens",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "D",
+   "raw_kb": 1528,
+   "light": {
+    "file": "models/carved-wooden-plate.glb",
+    "kb": 49,
+    "triangles": 2112,
+    "size_m": [
+     0.272,
+     0.038,
+     0.269
+    ]
+   },
+   "detail": null,
+   "materials": [
+    {
+     "name": "carved_wooden_plate",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "wooden-bowl-02",
+   "title": "Wooden Bowl 02",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/wooden_bowl_02",
+   "author": "Kuutti Siitonen",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "D",
+   "raw_kb": 2453,
+   "light": {
+    "file": "models/wooden-bowl-02.glb",
+    "kb": 130,
+    "triangles": 4666,
+    "size_m": [
+     0.131,
+     0.073,
+     0.125
+    ]
+   },
+   "detail": null,
+   "materials": [
+    {
+     "name": "wooden_bowl_02",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "brass-goblets",
+   "title": "Brass Goblets",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/brass_goblets",
+   "author": "Tina",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "D",
+   "raw_kb": 4665,
+   "light": {
+    "file": "models/brass-goblets.glb",
+    "kb": 228,
+    "triangles": 9600,
+    "size_m": [
+     0.453,
+     0.273,
+     0.298
+    ]
+   },
+   "detail": null,
+   "materials": [
+    {
+     "name": "brass_goblets_01",
+     "textured": true
+    },
+    {
+     "name": "brass_goblets_02",
+     "textured": true
+    },
+    {
+     "name": "brass_goblets_03",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "horse-head",
+   "title": "Horse Head",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/horse_head",
+   "author": "Tina",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "D",
+   "raw_kb": 1724,
+   "light": {
+    "file": "models/horse-head.glb",
+    "kb": 143,
+    "triangles": 12000,
+    "size_m": [
+     0.215,
+     0.419,
+     0.334
+    ]
+   },
+   "detail": null,
+   "materials": [
+    {
+     "name": "horse_head",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "jug-01",
+   "title": "Jug 01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/jug_01",
+   "author": "Kuutti Siitonen",
+   "license": "CC0 1.0",
+   "license_url": "https://polyhaven.com/license",
+   "license_verified": true,
+   "tier": "D",
+   "raw_kb": 1199,
+   "light": {
+    "file": "models/jug-01.glb",
+    "kb": 70,
+    "triangles": 5770,
+    "size_m": [
+     0.275,
+     0.211,
+     0.168
+    ]
+   },
+   "detail": null,
+   "materials": [
+    {
+     "name": "jug_01",
+     "textured": true
+    }
+   ],
+   "extensions": [],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (512 px hafif)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "glam-velvet-sofa",
+   "title": "GlamVelvetSofa",
+   "source": "Khronos glTF Sample Assets",
+   "source_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/GlamVelvetSofa",
+   "author": "Wayfair LLC",
+   "license": "CC BY 4.0",
+   "license_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/GlamVelvetSofa/LICENSE.md",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 3076,
+   "light": {
+    "file": "models/glam-velvet-sofa.glb",
+    "kb": 122,
+    "triangles": 4196,
+    "size_m": [
+     2.188,
+     0.788,
+     1.023
+    ]
+   },
+   "detail": {
+    "file": "models/glam-velvet-sofa.detail.glb",
+    "kb": 428,
+    "triangles": 4196,
+    "size_m": [
+     2.188,
+     0.788,
+     1.023
+    ]
+   },
+   "materials": [
+    {
+     "name": "GlamVelvetSofa_legs",
+     "textured": false
+    },
+    {
+     "name": "GlamVelvetSofa_feet",
+     "textured": false
+    },
+    {
+     "name": "GlamVelvetSofa_fabric_champagne",
+     "textured": false
+    },
+    {
+     "name": "GlamVelvetSofa_fabric_navy",
+     "textured": false
+    },
+    {
+     "name": "GlamVelvetSofa_fabric_gray",
+     "textured": false
+    },
+    {
+     "name": "GlamVelvetSofa_fabric_black",
+     "textured": false
+    },
+    {
+     "name": "GlamVelvetSofa_fabric_palepink",
+     "textured": false
+    }
+   ],
+   "extensions": [
+    "KHR_materials_sheen",
+    "KHR_materials_specular",
+    "KHR_materials_variants",
+    "KHR_texture_transform"
+   ],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma"
+   ]
+  },
+  {
+   "id": "sheen-chair",
+   "title": "SheenChair",
+   "source": "Khronos glTF Sample Assets",
+   "source_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/SheenChair",
+   "author": "Wayfair LLC",
+   "license": "CC0 1.0",
+   "license_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/SheenChair/LICENSE.md",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 4029,
+   "light": {
+    "file": "models/sheen-chair.glb",
+    "kb": 546,
+    "triangles": 24996,
+    "size_m": [
+     0.827,
+     0.686,
+     0.57
+    ]
+   },
+   "detail": {
+    "file": "models/sheen-chair.detail.glb",
+    "kb": 853,
+    "triangles": 39936,
+    "size_m": [
+     0.827,
+     0.686,
+     0.57
+    ]
+   },
+   "materials": [
+    {
+     "name": "fabric Mystere Mango Velvet",
+     "textured": true
+    },
+    {
+     "name": "wood Brown",
+     "textured": true
+    },
+    {
+     "name": "metal",
+     "textured": false
+    },
+    {
+     "name": "label",
+     "textured": true
+    },
+    {
+     "name": "fabric Mystere Peacock Velvet",
+     "textured": true
+    },
+    {
+     "name": "wood Black",
+     "textured": true
+    }
+   ],
+   "extensions": [
+    "KHR_materials_sheen",
+    "KHR_materials_variants",
+    "KHR_texture_transform"
+   ],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  },
+  {
+   "id": "specular-silk-pouf",
+   "title": "SpecularSilkPouf",
+   "source": "Khronos glTF Sample Assets",
+   "source_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/SpecularSilkPouf",
+   "author": "Wayfair LLC",
+   "license": "CC BY 4.0",
+   "license_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/SpecularSilkPouf/LICENSE.md",
+   "license_verified": true,
+   "tier": "L",
+   "raw_kb": 4524,
+   "light": {
+    "file": "models/specular-silk-pouf.glb",
+    "kb": 318,
+    "triangles": 25000,
+    "size_m": [
+     0.61,
+     0.198,
+     0.61
+    ]
+   },
+   "detail": {
+    "file": "models/specular-silk-pouf.detail.glb",
+    "kb": 858,
+    "triangles": 81280,
+    "size_m": [
+     0.61,
+     0.198,
+     0.61
+    ]
+   },
+   "materials": [
+    {
+     "name": "shot silk",
+     "textured": false
+    }
+   ],
+   "extensions": [
+    "KHR_materials_sheen",
+    "KHR_materials_specular"
+   ],
+   "changes": [
+    "glTF -> GLB",
+    "dokular WebP (1024 px hafif, 2048 px ayrıntılı)",
+    "Meshopt geometri sıkıştırma",
+    "hafif sürümde üçgen azaltma"
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "id": "wood_floor",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/wood_floor",
+   "license": "CC0 1.0",
+   "kb": 126
+  },
+  {
+   "id": "laminate_floor_02",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/laminate_floor_02",
+   "license": "CC0 1.0",
+   "kb": 171
+  },
+  {
+   "id": "oak_veneer_01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/oak_veneer_01",
+   "license": "CC0 1.0",
+   "kb": 150
+  },
+  {
+   "id": "walnut_veneer",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/walnut_veneer",
+   "license": "CC0 1.0",
+   "kb": 75
+  },
+  {
+   "id": "marble_01",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/marble_01",
+   "license": "CC0 1.0",
+   "kb": 62
+  },
+  {
+   "id": "granite_tile",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/granite_tile",
+   "license": "CC0 1.0",
+   "kb": 146
+  },
+  {
+   "id": "plastered_wall_04",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/plastered_wall_04",
+   "license": "CC0 1.0",
+   "kb": 19
+  },
+  {
+   "id": "brushed_concrete",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/brushed_concrete",
+   "license": "CC0 1.0",
+   "kb": 373
+  },
+  {
+   "id": "rough_linen",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/rough_linen",
+   "license": "CC0 1.0",
+   "kb": 502
+  },
+  {
+   "id": "photo_studio_loft_hall",
+   "kind": "hdri",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/photo_studio_loft_hall",
+   "license": "CC0 1.0",
+   "kb": 1602
+  },
+  {
+   "id": "studio_small_09",
+   "kind": "hdri",
+   "source": "Poly Haven",
+   "source_url": "https://polyhaven.com/a/studio_small_09",
+   "license": "CC0 1.0",
+   "kb": 1577
+  }
+ ]
+}
