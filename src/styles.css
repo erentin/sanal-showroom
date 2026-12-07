@@ -696,6 +696,8 @@ code {
   font-size: 34px;
   font-weight: 600;
   letter-spacing: 0.06em;
+  /* Talep numarası not edilir: eski stil rakamlarda 0 ve o karışmasın */
+  font-variant-numeric: lining-nums tabular-nums;
   margin: 4px 0 18px;
   user-select: all;
 }
