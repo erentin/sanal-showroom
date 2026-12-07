@@ -1,0 +1,148 @@
+{
+ "base": "https://sanal-showroom.vercel.app",
+ "date": "2026-12-07T20:04:36.578Z",
+ "environment": "Başsız Chrome, SwiftShader (yazılım tabanlı WebGL)",
+ "first_load_mb": 6.97,
+ "perf_sample": "0 FPS · 2352.2 ms (en kötü 2352) · 435 çizim · 939.787 üçgen · 366 mesh · 196 doku · 0.1 MB indirildi · kademe: high",
+ "passed": 25,
+ "failed": 0,
+ "results": [
+  {
+   "name": "İlk açılış: yükleme ekranı marka ve ilerleme gösteriyor",
+   "ok": true,
+   "ms": 6235
+  },
+  {
+   "name": "Giriş: sahne hazır olunca \"Showroom’a gir\" etkinleşiyor",
+   "ok": true,
+   "ms": 35307,
+   "detail": "ilk yük 7.0 MB (ağ aktarımı), hazır olma 9.0 sn (yazılım tabanlı WebGL)"
+  },
+  {
+   "name": "Rehberli tur: başlıyor, durak değişiyor, durdurulabiliyor",
+   "ok": true,
+   "ms": 84642
+  },
+  {
+   "name": "Bölüm navigasyonu: 10 bölümün hepsine geçiliyor",
+   "ok": true,
+   "ms": 216309,
+   "detail": "10 bölüm"
+  },
+  {
+   "name": "Living vinyetleri: Klasik Salon ve Doğu Mirası görüntüleri",
+   "ok": true,
+   "ms": 50936
+  },
+  {
+   "name": "Kamera çarpışması: duvardan ve bina dışına çıkılamıyor",
+   "ok": true,
+   "ms": 31608,
+   "detail": "cephe z=12.46, taş duvar x=7.25"
+  },
+  {
+   "name": "Ürün seçimi (ışın izleme): sahnede mobilyaya tıklanınca doğru ürün açılıyor",
+   "ok": true,
+   "ms": 42238,
+   "detail": "sofa-02"
+  },
+  {
+   "name": "Materyal konfigürasyonu: bölge seçimi showroom’da ve stüdyoda uygulanıyor",
+   "ok": true,
+   "ms": 87995,
+   "detail": "Minder: Konyak deri · İskelet: Koyu ceviz"
+  },
+  {
+   "name": "Koleksiyona ekleme (stüdyodan)",
+   "ok": true,
+   "ms": 12814
+  },
+  {
+   "name": "Asistan: gerçek katalogdan öneri, ürüne yönlendirme, ikinci ürünü ekleme",
+   "ok": true,
+   "ms": 132562,
+   "detail": "öneriler: Cubo Yan Sehpa, Truss Yan Sehpa, Linea Orta Sehpa, Halo Yuvarlak Sehpa | krem üçlü koltuk yanıtı: “Katalogda bu ölçütlere uyan ürün yok. Bütçeyi ya da kategoriyi değiştirerek tekrar deneyebilirsiniz.…”"
+  },
+  {
+   "name": "Consultation Lounge: Mert koleksiyon toplamını katalogdan hesaplıyor",
+   "ok": true,
+   "ms": 43844,
+   "detail": "toplam ₺27.400"
+  },
+  {
+   "name": "Koleksiyon paneli ve teklif talebi: özet, onay, talep numarası",
+   "ok": true,
+   "ms": 147750,
+   "detail": "FRM-261207-EB1B"
+  },
+  {
+   "name": "Koleksiyon kalıcılığı: sayfa yenilenince koleksiyon ve seçimler duruyor",
+   "ok": true,
+   "ms": 63341
+  },
+  {
+   "name": "Bozuk model: eksik dosyada sahne çökmüyor, yalnızca o nesne atlanıyor",
+   "ok": true,
+   "ms": 12992
+  },
+  {
+   "name": "Kat planı ve mini harita",
+   "ok": true,
+   "ms": 38683
+  },
+  {
+   "name": "Kaynak temizliği: düşük kademede uzak bölümler sahneden çıkarılıyor",
+   "ok": true,
+   "ms": 20358,
+   "detail": "10 → 4 bölüm"
+  },
+  {
+   "name": "Performans göstergesi (?perf=1) ölçüm üretiyor",
+   "ok": true,
+   "ms": 10848,
+   "detail": "0 FPS · 2352.2 ms (en kötü 2352) · 435 çizim · 939.787 üçgen · 366 mesh · 196 doku · 0.1 MB indirildi · kademe: high"
+  },
+  {
+   "name": "Yönetim paneli: talep görünüyor, durum ve not güncelleniyor",
+   "ok": true,
+   "ms": 3584
+  },
+  {
+   "name": "Yönetim paneli: ürünler, yerleşim editörü, varlık lisansları",
+   "ok": true,
+   "ms": 565,
+   "detail": "103 yerleşim planda"
+  },
+  {
+   "name": "Varlık lisans manifesti: her model için kaynak ve doğrulanmış lisans var",
+   "ok": true,
+   "ms": 2,
+   "detail": "86 model, 155 dosya"
+  },
+  {
+   "name": "Mobil: giriş, kumanda kolu ve alt panel",
+   "ok": true,
+   "ms": 32930
+  },
+  {
+   "name": "Mobil: ürün detayı, materyal değişimi, koleksiyon ve teklif akışı",
+   "ok": true,
+   "ms": 34706
+  },
+  {
+   "name": "Mobil: bölüm navigasyonu ve yerleşim taşması yok",
+   "ok": true,
+   "ms": 15885
+  },
+  {
+   "name": "Tablet (820 × 1180): yerleşim",
+   "ok": true,
+   "ms": 48428
+  },
+  {
+   "name": "Konsol ve ağ hatası denetimi",
+   "ok": true,
+   "detail": "uygulama kaynaklı hata yok"
+  }
+ ]
+}

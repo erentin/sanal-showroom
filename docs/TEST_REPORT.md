@@ -78,7 +78,35 @@ Hedef: `http://localhost:4173` · **25 / 25 denetim geçti.**
 
 ## Uçtan uca: canlı sürüm
 
-Bu rapor üretildiğinde canlı sürüme karşı koşulmamıştı.
+Hedef: `https://sanal-showroom.vercel.app` · 2026-12-07 · **25 / 25 denetim geçti.**
+
+| Denetim | Sonuç | Süre | Ayrıntı |
+| --- | --- | --- | --- |
+| İlk açılış: yükleme ekranı marka ve ilerleme gösteriyor | Geçti | 6,2 sn |  |
+| Giriş: sahne hazır olunca "Showroom’a gir" etkinleşiyor | Geçti | 35,3 sn | ilk yük 7.0 MB (ağ aktarımı), hazır olma 9.0 sn (yazılım tabanlı WebGL) |
+| Rehberli tur: başlıyor, durak değişiyor, durdurulabiliyor | Geçti | 84,6 sn |  |
+| Bölüm navigasyonu: 10 bölümün hepsine geçiliyor | Geçti | 216,3 sn | 10 bölüm |
+| Living vinyetleri: Klasik Salon ve Doğu Mirası görüntüleri | Geçti | 50,9 sn |  |
+| Kamera çarpışması: duvardan ve bina dışına çıkılamıyor | Geçti | 31,6 sn | cephe z=12.46, taş duvar x=7.25 |
+| Ürün seçimi (ışın izleme): sahnede mobilyaya tıklanınca doğru ürün açılıyor | Geçti | 42,2 sn | sofa-02 |
+| Materyal konfigürasyonu: bölge seçimi showroom’da ve stüdyoda uygulanıyor | Geçti | 88,0 sn | Minder: Konyak deri · İskelet: Koyu ceviz |
+| Koleksiyona ekleme (stüdyodan) | Geçti | 12,8 sn |  |
+| Asistan: gerçek katalogdan öneri, ürüne yönlendirme, ikinci ürünü ekleme | Geçti | 132,6 sn | öneriler: Cubo Yan Sehpa, Truss Yan Sehpa, Linea Orta Sehpa, Halo Yuvarlak Sehpa / krem üçlü koltuk yanıtı: “Katalogda bu ölçütlere uyan ürün yok. Bütçeyi ya da kategoriyi değiştirerek tekrar deneyebilirsiniz.…” |
+| Consultation Lounge: Mert koleksiyon toplamını katalogdan hesaplıyor | Geçti | 43,8 sn | toplam ₺27.400 |
+| Koleksiyon paneli ve teklif talebi: özet, onay, talep numarası | Geçti | 147,8 sn | FRM-261207-EB1B |
+| Koleksiyon kalıcılığı: sayfa yenilenince koleksiyon ve seçimler duruyor | Geçti | 63,3 sn |  |
+| Bozuk model: eksik dosyada sahne çökmüyor, yalnızca o nesne atlanıyor | Geçti | 13,0 sn |  |
+| Kat planı ve mini harita | Geçti | 38,7 sn |  |
+| Kaynak temizliği: düşük kademede uzak bölümler sahneden çıkarılıyor | Geçti | 20,4 sn | 10 → 4 bölüm |
+| Performans göstergesi (?perf=1) ölçüm üretiyor | Geçti | 10,8 sn | 0 FPS · 2352.2 ms (en kötü 2352) · 435 çizim · 939.787 üçgen · 366 mesh · 196 doku · 0.1 MB indirildi · kademe: high |
+| Yönetim paneli: talep görünüyor, durum ve not güncelleniyor | Geçti | 3,6 sn |  |
+| Yönetim paneli: ürünler, yerleşim editörü, varlık lisansları | Geçti | 0,6 sn | 103 yerleşim planda |
+| Varlık lisans manifesti: her model için kaynak ve doğrulanmış lisans var | Geçti | 0,0 sn | 86 model, 155 dosya |
+| Mobil: giriş, kumanda kolu ve alt panel | Geçti | 32,9 sn |  |
+| Mobil: ürün detayı, materyal değişimi, koleksiyon ve teklif akışı | Geçti | 34,7 sn |  |
+| Mobil: bölüm navigasyonu ve yerleşim taşması yok | Geçti | 15,9 sn |  |
+| Tablet (820 × 1180): yerleşim | Geçti | 48,4 sn |  |
+| Konsol ve ağ hatası denetimi | Geçti |  | uygulama kaynaklı hata yok |
 
 ## Zorunlu test başlıklarının karşılığı
 

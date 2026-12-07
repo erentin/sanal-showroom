@@ -41,6 +41,16 @@ Vercel'de `ANTHROPIC_API_KEY` tanımlayıp yeniden yayınlayın. İstemci `/api/
 npm run test:e2e -- https://sanal-showroom.vercel.app
 ```
 
+## Sorun giderme
+
+- **Derleme "Cannot find name 'process'" hatasıyla duruyor.** `@types/node` geliştirme bağımlılıklarında ve `tsconfig.json` içindeki `types` listesinde olmalıdır. Bu sürümün Vercel'e ilk gönderimi (commit `c03b04a`) tam bu nedenle başarısız oldu: paket yalnızca geçişli bağımlılıktı ve Vercel'in kullandığı Node 24 / npm 11 onu kök klasöre yükseltmedi. `ba63e91` ile düzeltildi.
+- **Yerelde Vercel derlemesini denemek için:** `npx vercel build` (önce `vercel pull` ya da elle bir `.vercel/project.json`). Node 24 ile denemek sorunu yerelde yakalar.
+- **Danışman "dil modeli" yerine kural tabanlı çalışıyor.** `/api/assistant` adresine GET isteği `{"enabled": false}` dönüyorsa `ANTHROPIC_API_KEY` tanımlı değildir ya da değişken eklendikten sonra yeniden yayın yapılmamıştır.
+
+## Geri alma
+
+Vercel panelinde Deployments altında önceki bir yayını "Promote to Production" ile geri alabilirsiniz. Depoda geliştirme dalı `forma-showroom`, yayın dalı `main`'dir.
+
 ## Durum
 
 | Kısım | Durum |

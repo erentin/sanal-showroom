@@ -73,7 +73,7 @@ Yayın klasörü (`dist`): 69,1 MB — modeller 52,0 MB, karakterler 9,4 MB, dok
 | Ortam | İlk açılışta ağdan aktarılan | "Showroom'a gir" hazır olana kadar |
 | --- | --- | --- |
 | Yerel önizleme sunucusu (JS sıkıştırmasız), Başsız Chrome, SwiftShader (yazılım tabanlı WebGL) | 9,45 MB | 9,7 sn |
-| Canlı sürüm | bu rapor üretildiğinde ölçülmemişti | |
+| Canlı sürüm (https://sanal-showroom.vercel.app), aynı test makinesinden | 6,97 MB | 9,0 sn |
 
 Hedef 8–12 MB idi. İlk açılışta yalnızca Karşılama ve Yeni Koleksiyon bölümlerinin modelleri, mimari dokular, HDRI, bir karakter ve uygulama paketi iner; diğer bölümler içeri girildikten sonra arka planda gelir. Süre ölçümü yazılım tabanlı WebGL'de alınmıştır; gölgelendirici derlemesi gerçek GPU'da farklı sürer.
 
