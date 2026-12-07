@@ -1,0 +1,21 @@
+$ npm run typecheck
+çıkış kodu 0
+
+$ npm run lint
+çıkış kodu 0
+
+$ npm run test:unit
+✔ gezinme: duvarlar ve bina dışı kapalı, bölüm kamera noktaları açık (1.278668ms)
+✔ gezinme: her bölüme girişten yol bulunuyor ve yol duvar kesmiyor (34.372028ms)
+✔ katalog: her yerleşim geçerli bir ürüne ve bölüme bağlı, malzeme bölgeleri tutarlı (2.366681ms)
+✔ araçlar: arama, bütçe filtresi, karşılaştırma, öneri (18.19929ms)
+✔ danışman: yalnızca katalogdaki ürünleri gösterir, olmayan bilgiyi uydurmaz (9.207673ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 193.279484
+çıkış kodu 0
